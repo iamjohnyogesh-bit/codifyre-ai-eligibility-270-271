@@ -1,0 +1,31 @@
+payer_name,payer_id,provider_npi,provider_name,member_id,last,first,dob,gender
+Aetna,60054,1234567893,Riverside Family Clinic,W606332814,Singh,Casey,1954-02-16,F
+Cigna,62308,9876543213,Lakeview Orthopedics,W258512514,Hayes,Alex,1983-12-28,M
+UnitedHealthcare,87726,1234567893,Riverside Family Clinic,W470321699,Patel,Alex,1985-02-03,M
+Blue Cross,00590,9876543213,Lakeview Orthopedics,W245218179,Hayes,Avery,1983-09-08,M
+Aetna,60054,1234567893,Riverside Family Clinic,W984156251,Chen,Jordan,1979-11-10,F
+Cigna,62308,9876543213,Lakeview Orthopedics,W566115399,Patel,Avery,1976-08-06,M
+UnitedHealthcare,87726,1234567893,Riverside Family Clinic,W281439384,Reed,Alex,1958-03-26,M
+Blue Cross,00590,9876543213,Lakeview Orthopedics,W166362531,Singh,Avery,1967-07-09,M
+Aetna,60054,1234567893,Riverside Family Clinic,W241113346,Nguyen,Morgan,1958-03-26,M
+Cigna,62308,9876543213,Lakeview Orthopedics,W427944189,Khan,Sam,1985-11-27,F
+UnitedHealthcare,87726,1234567893,Riverside Family Clinic,W857917746,Ortiz,Alex,1984-02-12,F
+Blue Cross,00590,9876543213,Lakeview Orthopedics,W588769577,Reed,Avery,1994-10-02,M
+Aetna,60054,1234567893,Riverside Family Clinic,W872689789,Singh,Sam,1981-05-03,F
+Cigna,62308,9876543213,Lakeview Orthopedics,W423115780,Ortiz,Taylor,1996-03-05,F
+UnitedHealthcare,87726,1234567893,Riverside Family Clinic,W721212867,Nguyen,Jamie,1996-03-23,F
+Blue Cross,00590,9876543213,Lakeview Orthopedics,W153617344,Singh,Jordan,1980-07-16,M
+Aetna,60054,1234567893,Riverside Family Clinic,W265511180,Hayes,Drew,1997-04-04,M
+Cigna,62308,9876543213,Lakeview Orthopedics,W818182739,Reed,Jordan,1982-09-02,F
+UnitedHealthcare,87726,1234567893,Riverside Family Clinic,W320209862,Hayes,Alex,1950-12-17,M
+Blue Cross,00590,9876543213,Lakeview Orthopedics,W200275752,Chen,Morgan,1954-06-14,F
+Aetna,60054,1234567893,Riverside Family Clinic,W728137735,Patel,Riley,2001-06-28,F
+Cigna,62308,9876543213,Lakeview Orthopedics,W182015551,Khan,Taylor,1977-05-01,M
+UnitedHealthcare,87726,1234567893,Riverside Family Clinic,W808900212,Singh,Casey,1983-02-17,M
+Blue Cross,00590,9876543213,Lakeview Orthopedics,W318865990,Chen,Jamie,1981-09-24,F
+Aetna,60054,1234567893,Riverside Family Clinic,W820487146,Patel,Alex,1956-01-24,F
+Cigna,62308,9876543213,Lakeview Orthopedics,W673995834,Reed,Jamie,1985-07-17,F
+UnitedHealthcare,87726,1234567893,Riverside Family Clinic,W467626755,Brooks,Jamie,1992-05-15,M
+Blue Cross,00590,9876543213,Lakeview Orthopedics,W141527563,Nguyen,Sam,2001-09-23,M
+Aetna,60054,1234567893,Riverside Family Clinic,W114206291,Rivera,Avery,1982-04-22,F
+Cigna,62308,9876543213,Lakeview Orthopedics,W258287937,Chen,Sam,1952-05-14,M
